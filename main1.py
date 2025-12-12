@@ -3,6 +3,7 @@
 -1 for water 
 0 for gun
 '''
+#generating random numbers
 import random
 computer=random.choice([-1,0,1])
 yourstr=input("Enter your choice: ")
